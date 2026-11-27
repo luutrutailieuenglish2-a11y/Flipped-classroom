@@ -1,0 +1,10 @@
+{
+  "name": "Ms. Hung's English Class",
+  "description": "A flipped classroom ESL/EFL learning platform with pre-class preparation, post-class speaking and writing practice, external learning resources, and AI-powered language feedback.",
+  "requestFramePermissions": [
+    "microphone"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
